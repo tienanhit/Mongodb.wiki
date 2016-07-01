@@ -1,0 +1,6 @@
+
+# Setup
+* link guide: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-linux/
+* Command
+       sudo apt-get update. 
+       sudo apt-get install -y mongodb-org
